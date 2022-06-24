@@ -49,4 +49,4 @@ This way, no matter how long the code has to wait for space in the transmit FIFO
 If using PlatformIO the above patch should be applied automatically via the included python script as part of the build
 see ./patches for more info.  
 
-This version also checks for a full buffer before trying to send a byte to the serial port, and this may be enough on its own to avoid the need for the patch under normal circumstances. An exception could be that the DTR becomes not ready in the short space of time between checking and sending (presumably for reasons unrelated to the data flow).
+
