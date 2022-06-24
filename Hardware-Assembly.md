@@ -35,8 +35,8 @@ Hot pluggable devices were not a thing in 1985!
 * Check solder for bridging or dry joints before plugging in
 * Assuming you are using the firmware in this project:
 
-   * Ensure you select 9600 baud on PCW to start with (you can then change and save the default see _AT_ commands)
-   * Enable hardware flow control on PCW and Modem (_AT&K1_) unless using baud rates < 9600 or QTERM (PCW Version)
-   * After initial setup remember to save your settings with _AT&W_
+   * Ensure you initially select 9600 baud on PCW (you can then change and save the default see _AT_ commands)
+   * Enable hardware flow control on PCW and Modem (_AT&K1_) unless using baud rates < 9600 or fast comms software e.g. QTERM (PCW Version)
+   * After initial setup including WiFi details remember to save your settings with _AT&W_
 
 
