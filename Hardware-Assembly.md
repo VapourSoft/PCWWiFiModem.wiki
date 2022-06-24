@@ -1,19 +1,25 @@
 # Hardware Assembly Notes
 
 ### Never connect or disconnect the PCW WiFi Modem with the power on!
+Hot pluggable devices were not a thing in 1985!
+
 
 
 ## Essential:
 
-### Incorrect orientation of connector or board could break the PCW ...
+**Ensure correct orientation of the PCW expansion connector to avoid damage to PCW or WiFi Modem:**
 
-Please ensure the correct orientation of the PCW expansion connector:  
+**Centronics connector version**: the connector should be orientated and soldered on the back of the PCB (opposite side to the ICs) so that when the WiFi Modem is plugged in the text on the PCB is the right way up (see photo)
 
-**Centronics connector version**: the connector should be orientated and soldered on the opposite side of the ICs so that when the WiFi Modem is plugged in the text on the PCB is the right way up (see photo)
+**Edge connector version**: the connector should be soldered on the back of the PCB (opposite side to the ICs).  You must plug in the WiFi Modem so that the text on the PCB is the right way up.  You should add an Intercontact Key Plug to the edge socket connector in line with the PCW's edge connector gap to ensure it can only be plugged in this way.
 
-**Edge connector version**: the connector should be soldered on the opposite side to the ICs.  You must plug in the WiFi Modem so that the text on the PCB is the right way up.  You should add an Intercontact Key Plug to the edge socket connector in line with the PCW's edge connector gap to ensure it can only be plugged in this way.
+**Ensure that Components are oriented correctly**:  
+* For the ICs - pay attention to the circular notch on the PCB IC outlines which you should align with your sockets, but most importantly with the ICs themselves.  Note that the **Z80 Dart is mounted inverted** in relation to the other ICs.
+* For D1 Mini and Logic Converter refer to the annotations printed on PCB
 
-### Suggested order of solder assembly:
+
+
+## Suggested order of solder assembly:
 
 1. Capacitors
 2. IC Sockets
@@ -24,13 +30,13 @@ Please ensure the correct orientation of the PCW expansion connector:
 7. WeMos D1 Mini 
 
 
+## Tips
+* Use sockets for ICs and D1 Mini
+* Check solder for bridging or dry joints before plugging in
+* Assuming you are using the firmware in this project:
 
-
-
-
-
-### Tips
-Use sockets for ICs and D1 Mini
-Check soldering for bridging or dry joints before plugging in
+   * Ensure you select 9600 baud on PCW to start with (you can then change and save the default see _AT_ commands)
+   * Enable hardware flow control on PCW and Modem (_AT&K1_) unless using baud rates < 9600 or QTERM (PCW Version)
+   * After initial setup remember to save your settings with _AT&W_
 
 
