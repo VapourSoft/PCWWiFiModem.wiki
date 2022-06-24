@@ -1,4 +1,5 @@
-## Original Notes notes from RetroWifiModem's README.md
+## Original Notes
+from RetroWifiModem's README.md
 
 
 ### RTS/CTS handshaking and a dead spin loop issue
