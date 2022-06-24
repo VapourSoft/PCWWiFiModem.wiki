@@ -1,11 +1,11 @@
 # Hardware Assembly Notes
 
-### Never connect or disconnect the PCW WiFi Modem with the power on!
+*Never connect or disconnect the PCW WiFi Modem with the power on!*
 Hot pluggable devices were not a thing in 1985!
 
 
 
-## Essential:
+## Essential
 
 **Ensure correct orientation of the PCW expansion connector to avoid damage to PCW or WiFi Modem:**
 
@@ -19,7 +19,7 @@ Hot pluggable devices were not a thing in 1985!
 
 
 
-## Suggested order of solder assembly:
+## Order of assembly
 
 1. Capacitors
 2. IC Sockets
