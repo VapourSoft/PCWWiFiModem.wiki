@@ -1,6 +1,4 @@
-# Original implementation notes from RetroWifiModem's README.md
-
-### Original Notes:
+## Original Notes notes from RetroWifiModem's README.md
 
 
 ### RTS/CTS handshaking and a dead spin loop issue
@@ -45,7 +43,7 @@ uart_do_write_char(const int uart_nr, char c)
 This way, no matter how long the code has to wait for space in the transmit FIFO, the watchdog is kept well fed and quiet.
 
 
-### New Notes: 
+## Additional Notes: 
 
 If using PlatformIO the above patch should be applied automatically via the included python script as part of the build
 see ./patches for more info.  
