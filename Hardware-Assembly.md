@@ -1,7 +1,6 @@
-# Hardware Assembly Notes
 
-*Never connect or disconnect the PCW WiFi Modem with the power on!*
-Hot pluggable devices were not a thing in 1985!
+> **Never connect or disconnect the PCW WiFi Modem with the power on!**
+> Hot pluggable devices were not a thing in 1985.
 
 
 
