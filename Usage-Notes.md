@@ -11,8 +11,31 @@
 * Fake telnet ( ATNET2 / dial prefix: + )
   * Telnet protocol commands are both sent and interpreted.  
 
-If during a connection you see double echoing of your keystrokes, it is likely that you are connected using either Real or Fake telnet to a server that does not support telnet commands.  In this case, try connecting with "No telnet"
+If during a connection you see double echoing of your keystrokes, it is likely that you are using Real or Fake telnet with a server that does not support telnet commands.  In this case, try connecting with "No telnet"
 
 ## Remote login to PCW 
 _How to log into your PCW using telnet from any machine_
-<br>Coming soon ...
+
+**Modem Setup**<br>
+Ensure connection to WiFi then issue the following modem commands...
+* `AT$SP=23` Listen for connections on port 23 
+* `ATS0=3`   Auto answer after 3 'Rings' (any number higher than 0 will enable autoanswer)
+
+**PCW Setup**<br>
+In CP/M on the PCW run `DEVICE CON:=SIO` - this allows the computer to be controlled from the serial port. To redirect control back to the PCW hardware you would need to type from the remote terminal `DEVICE CON:=CRT` 
+
+**Connect**<br>
+`telnet pcwmodem.local` or `telnet PCW_IP_Address`<br>
+You can find the PCW's IP Address using the `ATI` modem command
+
+## Redirecting the printer
+It is possible to redirect the printer to the serial port. So provided you can establish a prior connection with appropriate software on the remote machine, you may be able to print remotely.  
+
+**CP/M**
+`DEVICE LST:=SIO` Redirects the printer to the serial port.
+
+**Locoscript**
+You will need LocoScript 2 or later and will need to install an appropriate printer driver which supports serial connections.
+
+## File transfers
+There are many ways to transfer files between your PCW and other machines using the modem.  If you have a linux based machine, one easy way is to enable telnet connections and install kermit on it.  You can then use PCW comms software (which supports kermit) to dial your linux machine's IP address and login.  Through your new remote linux terminal you can issue 'kermit send' and 'kermit receive' commands.  Please note there are security implications of enabling and using a telnet server!
