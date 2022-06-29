@@ -46,7 +46,7 @@ This way, no matter how long the code has to wait for space in the transmit FIFO
 
 ## Additional Notes
 
-If using PlatformIO the above patch should be applied automatically via the included python script as part of the build
-see ./patches for more info.  
+If you build with PlatformIO the above patch should be applied automatically via the included python script as part of the build
+see platformio.ini and ./patches.  
 
 
