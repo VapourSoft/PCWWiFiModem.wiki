@@ -10,7 +10,7 @@
 
 **Centronics connector PCB version**: the connector should be orientated and soldered on the back of the PCB (opposite side to the ICs) so that when the WiFi Modem is plugged in the text on the PCB is the right way up (see photo)
 
-**Edge connector PCB version**: the connector should be soldered on the back of the PCB (opposite side to the ICs).  You must plug in the WiFi Modem so that the text on the PCB is the right way up.  You should add an Intercontact Key Plug to the edge socket connector in line with the PCW's edge connector gap to ensure it can only be plugged in this way.
+**Edge connector PCB version**: the connector should be soldered on the back of the PCB (opposite side to the ICs).  You must always plug in the WiFi Modem so that the text on the PCB is the right way up - you should add an "Intercontact Key Plug" to the edge socket connector in line with the PCW's PCB edge gap to ensure it can only be plugged in this way.
 
 **Ensure that Components are oriented correctly**:  
 * For the ICs - pay attention to the circular notch on the PCB IC outlines which you should align with your sockets, but most importantly with the ICs themselves.  Note that the **Z80 Dart is mounted inverted** in relation to the other ICs.
