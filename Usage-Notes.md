@@ -1,7 +1,7 @@
 # Connections
 
 ## Baud rates
-Although 9600 baud is currently the default, it can be a bit fast for CP/M on the PCW to keep up with without enabling hardware flow control.  The PCW version of QTERM is faster, you may not need flow control using this.  Either way its simple enough to enable hardware flow control on the PCW side (SETSIO, MAIL232 etc) and on the modem using the command AT&K1
+Although 9600 baud is currently the default, it can be a bit fast for CP/M on the PCW to keep up with without enabling hardware flow control.  The result of this is missing characters when a lot of data is received too quickly.  The PCW version of QTERM is faster, you may not need flow control using this, but either way its simple enough to enable hardware flow control on the PCW side (SETSIO, MAIL232 etc) and on the modem using the command AT&K1
 
 ## Connection Types
 
