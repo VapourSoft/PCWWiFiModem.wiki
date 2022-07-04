@@ -1,7 +1,10 @@
 # Connections
 
 ## Baud rates
-Although 9600 baud is currently the default, it can be a bit fast for CP/M on the PCW to keep up with resulting in occasional missing characters when a lot of data is received too quickly.  The solution is to enable hardware flow control on the PCW side (in SETSIO, MAIL232 etc) and on the modem using the command AT&K1.  The PCW version of QTERM (recommended) is faster, you may not need flow control using this, but either way it's simple enough to enable it.
+
+Higher baud rates can result in lost characters on the screen in CP/M Plus 1.4 and earlier.  Please ensure you boot CP/M Plus 1.7 or later if you are using 9,600 / 19,200 baud. 
+
+Enabling Hardware Flow Control on the PCW side (in SETSIO, MAIL232 etc) and on the modem using the command AT&K1 is recommended for higher baud rates to protect against the PCW's receiving buffer overflowing resulting in data loss.
 
 ## Connection Types
 
