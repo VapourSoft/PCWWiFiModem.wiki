@@ -4,7 +4,7 @@
 
 Higher baud rates can result in lost characters on the screen in CP/M Plus 1.4 and earlier.  Please ensure you boot CP/M Plus 1.7 or later if you are using 9,600 / 19,200 baud. 
 
-Enabling Hardware Flow Control on the PCW side (in SETSIO, MAIL232 etc) and on the modem using the command AT&K1 is recommended for higher baud rates to protect against the PCW's receiving buffer overflowing resulting in data loss.
+Enabling Hardware Flow Control on the PCW side (in SETSIO, MAIL232 etc) and on the modem using the command AT&K1 is recommended for higher baud rates to protect against the PCW's receive buffer overflowing and resulting data loss.
 
 ## Connection Types
 
