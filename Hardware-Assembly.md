@@ -2,7 +2,7 @@
 > **Never connect or disconnect the PCW WiFi Modem with the power on!**
 > Hot pluggable devices were not a thing in 1985.
 
-![](https://user-images.githubusercontent.com/7388351/174829402-e5ef6559-9daf-4006-9145-2cd301b8c88e.jpg | width=300)
+<img src="https://user-images.githubusercontent.com/7388351/174829402-e5ef6559-9daf-4006-9145-2cd301b8c88e.jpg" width="200" height="400" />
 
 ## Essential
 
