@@ -4,8 +4,12 @@ Welcome to the PCWWiFiModem wiki!
 ![IMG_1991](https://user-images.githubusercontent.com/7388351/174829402-e5ef6559-9daf-4006-9145-2cd301b8c88e.jpg)
 
 
-# PCB for the PCW 8256/8512 Centronics expansion version:
+# PCB Centronics expansion version:
 ![IMG_1993](https://user-images.githubusercontent.com/7388351/174829456-bd872cc2-19c1-4896-a7af-a1f8bb2dee03.JPG)
+
+# PCB (rear) Edge connector expansion version with connector:
+![s-l500](https://user-images.githubusercontent.com/7388351/185817392-3936ba5d-a68e-49f6-820f-8eb89d49b2c9.png)
+
 
 # Get online!
 ![IMG_1992](https://user-images.githubusercontent.com/7388351/174829488-f2b3f3bb-2e12-49cd-9ded-d6a483198bd8.jpg)
