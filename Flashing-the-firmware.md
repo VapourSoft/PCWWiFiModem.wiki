@@ -6,7 +6,7 @@ The easiest way to get going if you don't are not planning to build the firmware
 2) Unzip FlashESP-1.2.zip
 3) Download the latest PCW WiFi Modem firmware.bin from here: https://github.com/VapourSoft/PCWWiFiModem/releases
 4) Copy the downloaded firmware.bin into the same directory you unzipped FlashESP-1.2.zip to
-<br/>
+***
 You should now have a directory looking similar to this: 
 ![image](https://user-images.githubusercontent.com/7388351/186262859-4f96b099-6c44-4272-8e32-7f2138682bca.png)
 5) Ensure the WeMos D1 Mini is connected using a Mini USB cable to the PC
