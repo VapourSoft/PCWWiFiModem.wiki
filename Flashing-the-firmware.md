@@ -5,7 +5,7 @@ The easiest way to get going if you are not planning to build the firmware yours
 1) Download ESPEasyFlasher (e.g. FlashESP-1.2.zip) from here: https://github.com/raomin/ESPEasyFlasher/releases 
 2) Unzip FlashESP-1.2.zip
 3) Download the latest PCW WiFi Modem firmware.bin from here: https://github.com/VapourSoft/PCWWiFiModem/releases
-4) Copy the downloaded firmware.bin into the same directory you unzipped FlashESP-1.2.zip to
+4) Copy the downloaded firmware.bin into the unzipped FlashESP-1.2 directory
 ***
 You should now have a directory looking similar to this: 
 ![image](https://user-images.githubusercontent.com/7388351/186262859-4f96b099-6c44-4272-8e32-7f2138682bca.png)
