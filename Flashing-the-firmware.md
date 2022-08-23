@@ -11,12 +11,17 @@ You should now have a directory looking similar to this:
 ![image](https://user-images.githubusercontent.com/7388351/186262859-4f96b099-6c44-4272-8e32-7f2138682bca.png)
 ***
 5) Ensure the WeMos D1 Mini is connected correctly to the PC using a Mini USB cable.  
-5) Run FlashESP8266.exe
+6) Run FlashESP8266.exe
+7) Select the COM-Port that the D1 Mini is using, the Firmware
 ***
 ![image](https://user-images.githubusercontent.com/7388351/186263087-9764b4e7-d765-4bea-a193-9f910cbde032.png)
 ***
-6) Select the COM-Port that the D1 Mini is using, the Firmware, and then click [Upload to ESP]
+8) Click [Upload to ESP]
 ***
-![image](https://user-images.githubusercontent.com/7388351/186263768-f792637d-3b17-4033-a94c-9518418214a9.png)
+All being well you should see: 
+![image](https://user-images.githubusercontent.com/7388351/186266860-d8af12cf-6556-4053-859b-3cf20f362a4c.png)
+***
+
+
 
 
