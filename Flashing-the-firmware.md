@@ -12,7 +12,7 @@ You should now have a directory looking similar to this:
 ***
 5) Ensure the WeMos D1 Mini is connected correctly to the PC using a Mini USB cable.  
 6) Run FlashESP8266.exe
-7) Select the COM-Port that the D1 Mini is using, the Firmware
+7) Select the COM-Port that the D1 Mini is using, and the firmware.bin file
 ***
 ![image](https://user-images.githubusercontent.com/7388351/186263087-9764b4e7-d765-4bea-a193-9f910cbde032.png)
 ***
