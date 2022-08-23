@@ -1,6 +1,6 @@
-The easiest way to get going if you don't are not planning to build the firmware yourself is to flash the D1 mini with the pre-built firmware ... 
+The easiest way to get going if you are not planning to build the firmware yourself is to flash the D1 mini with the pre-built binary ... 
 
-# Windows
+## Windows
 
 1) Download ESPEasyFlasher (e.g. FlashESP-1.2.zip) from here: https://github.com/raomin/ESPEasyFlasher/releases 
 2) Unzip FlashESP-1.2.zip
