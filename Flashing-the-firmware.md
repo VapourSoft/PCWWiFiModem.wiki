@@ -10,7 +10,7 @@ The easiest way to get going if you are not planning to build the firmware yours
 You should now have a directory looking similar to this: 
 ![image](https://user-images.githubusercontent.com/7388351/186262859-4f96b099-6c44-4272-8e32-7f2138682bca.png)
 ***
-5) Ensure the WeMos D1 Mini is connected using a Mini USB cable to the PC
+5) Ensure the WeMos D1 Mini is connected correctly to the PC using a Mini USB cable.  
 5) Run FlashESP8266.exe
 ***
 ![image](https://user-images.githubusercontent.com/7388351/186263087-9764b4e7-d765-4bea-a193-9f910cbde032.png)
