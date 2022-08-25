@@ -18,7 +18,7 @@
 
 
 
-## Order of assembly
+## Suggested order of assembly
 
 1. Capacitors
 2. IC Sockets
