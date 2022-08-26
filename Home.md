@@ -13,4 +13,8 @@ Welcome to the PCWWiFiModem wiki!
 
 # Get online!
 ![IMG_1992](https://user-images.githubusercontent.com/7388351/174829488-f2b3f3bb-2e12-49cd-9ded-d6a483198bd8.jpg)
+* Now you can use Kermit on your PCW over WiFi to transfer files
+* Over 1,000 BBS to explore: https://www.telnetbbsguide.com/bbs/connection/telnet/
+* You can even redirect printer output over serial and with some ingenuity do some wireless printing
+
 
