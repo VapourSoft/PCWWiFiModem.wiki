@@ -36,6 +36,6 @@
 
    * Ensure you initially select 9600 baud on PCW (you can then change and save the default see _AT_ commands)
    * If using baud rates 9,600 or 19,200 then it is recommended you enable hardware flow control on the PCW and Modem.  You should also use CP/M version 1.7 or above 
-   * After initial setup including WiFi details remember to save your settings with _AT&W_ if you want them to be restored after a reset or power off.
+   * After the initial setup (Wifi details etc), remember to save your settings with _AT&W_ if you want them to be restored after a reset or power off.
 
 
