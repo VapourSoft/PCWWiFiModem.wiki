@@ -71,25 +71,32 @@ It is possible to redirect the printer to the serial port. So provided you can e
 You will need LocoScript 2 or later and will need to install an appropriate printer driver which supports serial connections.
 
 ## File transfers
-There are many ways to transfer files between your PCW and other machines using the modem.  If you have a linux based machine, one easy way is to enable telnet connections and install kermit on it.  You can then use PCW comms software (which supports kermit) to dial your linux machine's IP address and login.  Through your new remote linux terminal you can issue 'kermit send' and 'kermit receive' commands.  Please note there are security implications of enabling and using a telnet server!
+There are many ways to transfer files between your PCW and other machines using the modem.  If you have a linux based machine, one easy way is to enable telnet connections and install kermit on it.  You can then use PCW comms software (which supports kermit) to dial your linux machine's IP address and login.  Through your new remote linux terminal, you can issue 'kermit send' and 'kermit receive' commands.  Please note there are security implications of enabling and using a telnet server!
 
 ## Resetting
 Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM.
-Although the settings can be reset to default through the modem command, if for any reason you are unable to communicate with the modem you may need to clear the EEPROM (this is not quite the same as re-flashing the firmware).  One way to do this is to compile and run this on the D1 mini ...
+Although the settings can be reset to default through the modem command if for any reason you are unable to communicate with the modem you may need to clear the EEPROM (this is not quite the same as re-flashing the firmware).  One way to do this is to compile and run this on the D1 mini ...
 
-`#include <EEPROM.h>`
 
-`void setup() {`
-    `EEPROM.begin(512);`
-    `// write a 0 to all 512 bytes of the EEPROM`
-    `for (int i = 0; i < 512; i++) {`
-        `EEPROM.write(i, 0);`
-    `}`
-    `EEPROM.end();`
-`}`
+`{
+#include <EEPROM.h>
 
-`void loop() {`
-`}`
+void setup() {
+
+    EEPROM.begin(512);
+
+    // write a 0 to all 512 bytes of the EEPROM
+
+    for (int i = 0; i < 512; i++) {
+
+        EEPROM.write(i, 0);
+
+    }
+
+    EEPROM.end();
+
+}
+}`
 
 
 
