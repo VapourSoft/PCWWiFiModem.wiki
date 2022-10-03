@@ -21,7 +21,7 @@ If you enable hardware flow control on the modem, then you must also enable it o
 * Fake telnet ( ATNET2 / dial prefix: + )
   * Telnet protocol commands are both sent and interpreted.  
 
-If during a connection you see double echoing of your keystrokes, it is likely that you are using Real or Fake telnet with a server that does not support telnet commands.  In this case, try connecting with "No telnet"
+If during a connection you see double echoing of your keystrokes or echoing when you don't expect it, it is likely that you are using Real or Fake telnet connection with a server that does not support the telnet protocol.  In this case, try connecting with "No telnet"
 
 ## View Data / Prestel
 
