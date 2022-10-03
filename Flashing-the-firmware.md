@@ -1,5 +1,7 @@
 The easiest way to get going if you are not planning to build the firmware yourself is to flash the D1 mini with the pre-built binary ... 
 
+_**Do not flash the firmware via USB while the device is attached to the PCW**.  The D1 Mini should be removed from the board before flashing_
+
 ## Using ESPEasyFlasher (Windows only)
 
 1) Download ESPEasyFlasher (e.g. FlashESP-1.2.zip) from here: https://github.com/raomin/ESPEasyFlasher/releases 
@@ -31,5 +33,5 @@ e.g.
 
 
 ## Updating the firmware "OTA"
-Once flashed and the connection to WiFi is configured, firmware can also be updated through WiFi using the default OTA upload capability in Arduino IDE, PlatformIO (see platformio.ini), or the ESP8266 framework's espota.py
+Once flashed and the connection to WiFi is established, firmware can also be updated through WiFi using the default OTA upload capability in Arduino IDE, PlatformIO (see platformio.ini), or the ESP8266 framework's espota.py
 
