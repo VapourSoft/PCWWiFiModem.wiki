@@ -1,6 +1,6 @@
 The easiest way to get going if you are not planning to build the firmware yourself is to flash the D1 mini with the pre-built binary ... 
 
-## Windows
+## Using ESPEasyFlasher (Windows only)
 
 1) Download ESPEasyFlasher (e.g. FlashESP-1.2.zip) from here: https://github.com/raomin/ESPEasyFlasher/releases 
 2) Unzip FlashESP-1.2.zip
@@ -21,3 +21,15 @@ You should now have a directory looking similar to this:
 All being well you should see: 
 ![image](https://user-images.githubusercontent.com/7388351/186266860-d8af12cf-6556-4053-859b-3cf20f362a4c.png)
 ***
+
+
+## Using esptool
+Alternatively, pre-built firmware https://github.com/VapourSoft/PCWWiFiModem/releases can be uploaded using the *esptool.py* tool in the ESP8266 framework's tools directory. 
+
+e.g.
+ `python -m esptool --chip esp8266 --port COM7 write_flash --flash_mode dio --flash_size detect 0x0 "firmware.bin"`
+
+
+## Updating the firmware "OTA"
+Once flashed and the connection to WiFi is configured, firmware can also be updated through WiFi using the default OTA upload capability in Arduino IDE, PlatformIO (see platformio.ini), or the ESP8266 framework's espota.py
+
