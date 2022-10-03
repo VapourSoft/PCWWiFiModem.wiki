@@ -6,6 +6,9 @@ Higher baud rates can result in lost characters on the screen in CP/M Plus 1.4 a
 
 Enabling Hardware Flow Control on the PCW side (in SETSIO, MAIL232 etc) and on the modem using the command AT&K1 is recommended for higher baud rates to protect against the PCW's receive buffer overflowing and resulting data loss.
 
+Note:
+If you enable hardware flow control on the modem, then you must also enable it on the PCW otherwise you won't be able to communicate with it at all (see Resetting below). 
+
 ## Connection Types
 
 * No telnet ( ATNET0  / dial prefix: - )
@@ -68,6 +71,27 @@ You will need LocoScript 2 or later and will need to install an appropriate prin
 
 ## File transfers
 There are many ways to transfer files between your PCW and other machines using the modem.  If you have a linux based machine, one easy way is to enable telnet connections and install kermit on it.  You can then use PCW comms software (which supports kermit) to dial your linux machine's IP address and login.  Through your new remote linux terminal you can issue 'kermit send' and 'kermit receive' commands.  Please note there are security implications of enabling and using a telnet server!
+
+## Resetting
+Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM.
+Although the settings can be reset to default through the modem command, if for any reason you are unable to communicate with the modem you may need to clear the EEPROM (this is not quite the same as re-flashing the firmware).  One way to do this is to compile and run this on the D1 mini ...
+
+`#include <EEPROM.h>
+
+void setup() {
+    EEPROM.begin(512);
+    // write a 0 to all 512 bytes of the EEPROM
+    for (int i = 0; i < 512; i++) {
+        EEPROM.write(i, 0);
+    }
+    EEPROM.end();
+}
+
+void loop() {
+}`
+
+
+
 
 ***
 
