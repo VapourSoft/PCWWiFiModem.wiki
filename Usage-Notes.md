@@ -55,11 +55,15 @@ Ensure connection to WiFi then issue the following modem commands...
 * `ATS0=3`   Auto answer after 3 'Rings' (any number higher than 0 will enable autoanswer)
 
 **PCW Setup**<br>
-In CP/M on the PCW run `DEVICE CON:=SIO` - this allows the computer to be controlled from the serial port. To redirect control back to the PCW hardware you would need to type from the remote terminal `DEVICE CON:=CRT` 
+In CP/M on the PCW run `DEVICE CON:=SIO` - this allows the computer to be controlled from the serial port. 
 
 **Connect**<br>
 `telnet pcwmodem.local` or `telnet PCW_IP_Address`<br>
 You can find the PCW's IP Address using the `ATI` modem command
+
+**Disconnect**<br>
+To redirect control back to the PCW hardware you would need to type from the **remote** terminal `DEVICE CON:=CRT` 
+
 
 ## Redirecting the printer
 It is possible to redirect the printer to the serial port. So provided you can establish a prior connection with appropriate software on the remote machine, you may be able to print remotely.  
