@@ -96,4 +96,4 @@ The saved settings can be reset to default through the modem command `AT&F`, but
 
 ***
 
-* _Captured using VDU terminal and Joyce Emulator connected to D1 mini running the current PCWWiFiModem firmware_
+* _Viewdata screens above captured using VDU terminal and Joyce Emulator connected to D1 mini running the current PCWWiFiModem firmware_
