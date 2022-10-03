@@ -6,7 +6,7 @@ _**Do not flash the firmware via USB while the device is attached to the PCW**. 
 
 1) Download ESPEasyFlasher (e.g. FlashESP-1.2.zip) from here: https://github.com/raomin/ESPEasyFlasher/releases 
 2) Unzip FlashESP-1.2.zip
-3) Download the latest PCW WiFi Modem firmware.bin from here: https://github.com/VapourSoft/PCWWiFiModem/releases
+3) Download the latest PCW WiFi Modem firmware.bin from <a href="https://github.com/VapourSoft/PCWWiFiModem/releases">Releases</a>
 4) Copy the downloaded firmware.bin into the unzipped FlashESP-1.2 directory
 ***
 You should now have a directory looking similar to this: 
@@ -26,7 +26,7 @@ All being well you should see:
 
 
 ## Using esptool
-Alternatively, pre-built firmware https://github.com/VapourSoft/PCWWiFiModem/releases can be uploaded using the *esptool.py* tool in the ESP8266 framework's tools directory. 
+Alternatively, pre-built <a href="https://github.com/VapourSoft/PCWWiFiModem/releases">Releases</a> can be uploaded using the *esptool.py* tool in the ESP8266 framework's tools directory. 
 
 e.g.
  `python -m esptool --chip esp8266 --port COM7 write_flash --flash_mode dio --flash_size detect 0x0 "firmware.bin"`
@@ -35,3 +35,5 @@ e.g.
 ## Updating the firmware "OTA"
 Once flashed and the connection to WiFi is established, firmware can also be updated through WiFi using the default OTA upload capability in Arduino IDE, PlatformIO (see platformio.ini), or the ESP8266 framework's espota.py
 
+## Testing
+You can test the D1 mini's  modem firmware after flashing directly through the USB cable.  You will need terminal software on your computer that can connect to the com port.  You can even configure the <a href="https://www.seasip.info/Unix/Joyce/index.html">Joyce Emulator</a> to use it via the emulated CPS8256!
