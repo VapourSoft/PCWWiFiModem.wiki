@@ -1,4 +1,20 @@
-Welcome to the PCWWiFiModem wiki!
+**Welcome to the PCWWiFiModem wiki!**
+
+# Get online!
+<table>
+<tr>
+<img src="https://user-images.githubusercontent.com/7388351/174829488-f2b3f3bb-2e12-49cd-9ded-d6a483198bd8.jpg" width="50%" height="50%" />
+<img src="https://user-images.githubusercontent.com/7388351/193588802-2670c9a3-cb10-4ca8-8112-7915798cc305.png" width="50%" height="50%" />
+</tr>
+</table>
+
+* Now you can transfer files to and from your PCW over WiFi using software like Kermit etc
+* Explore over 1,000 BBS : https://www.telnetbbsguide.com/bbs/connection/telnet/
+* Maybe even try out some MUDs: https://www.topmudsites.com/lastmonth.html
+* You can even redirect the PCW printer output over serial, and with a little ingenuity print wirelessly see: https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes
+
+
+# The hardware
 
 <table>
 <tr>
@@ -21,19 +37,4 @@ Welcome to the PCWWiFiModem wiki!
 </td>
 </tr>
 </table>
-
-# Get online!
-<table>
-<tr>
-<img src="https://user-images.githubusercontent.com/7388351/174829488-f2b3f3bb-2e12-49cd-9ded-d6a483198bd8.jpg" width="50%" height="50%" />
-<img src="https://user-images.githubusercontent.com/7388351/193588802-2670c9a3-cb10-4ca8-8112-7915798cc305.png" width="50%" height="50%" />
-</tr>
-</table>
-
-* Now you can transfer files to and from your PCW over WiFi using software like Kermit etc
-* Explore over 1,000 BBS : https://www.telnetbbsguide.com/bbs/connection/telnet/
-* Maybe even try out some MUDs: https://www.topmudsites.com/lastmonth.html
-* You can even redirect the PCW printer output over serial, and with a little ingenuity print wirelessly see: https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes
-
-
 
