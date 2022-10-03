@@ -1,5 +1,3 @@
-## Command Reference
-
 Multiple AT commands can be typed in on a single line. Spaces between
 commands are allowed, but not within commands (i.e. AT S0=1 X1 Q0 is
 fine; ATS 0=  1 is not). Commands that take a string as an argument
