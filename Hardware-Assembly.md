@@ -20,7 +20,7 @@
 
 ## Suggested order of assembly
 
-1. Capacitors
+1. Capacitors & Resistor
 2. IC Sockets
 3. Sparkfun Logic Converter
 4. WeMos D1 Mini Sockets
