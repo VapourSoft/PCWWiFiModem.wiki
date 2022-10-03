@@ -75,8 +75,24 @@ There are many ways to transfer files between your PCW and other machines using 
 
 ## Resetting
 Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM.
-Although the settings can be reset to default through the modem command if for any reason you are unable to communicate with the modem you may need to clear the EEPROM (this is not quite the same as re-flashing the firmware).  One way to do this is to compile and run this on the D1 mini ...
+The saved settings can be reset to default through the modem command `AT&F`, but if for any reason you are unable to communicate with the modem you may need to clear the NVRAM/EEPROM (re-flashing the firmware does not necessarily do this).  One way to clear the EEPROM is to compile and run this on the D1 mini ...
 
+`#include <EEPROM.h>`
+
+`void setup() {`
+
+    EEPROM.begin(512);
+
+    // write a 0 to all 512 bytes of the EEPROM
+
+    for (int i = 0; i < 512; i++) {
+
+        EEPROM.write(i, 0);
+
+    }
+
+    EEPROM.end();
+`}`
 
 ***
 
