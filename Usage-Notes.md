@@ -38,12 +38,12 @@ You will need terminal software which supports ViewData and need to connect with
 
 
 
-Here is a link to the VDU terminal software which supports ViewData:
+Here are some links to the ViewData VDU terminal software:
 * http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.com
-* http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.doc
 * http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.ovl
+* http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.doc
 
-_Tip: if you are required to press "ENTER" and it doesn't work, try # instead._
+_Tip: if a page requires you to press "ENTER" but nothing happens, try # instead._
 
 
 ## Remote login to PCW 
@@ -81,9 +81,10 @@ There are many ways to transfer files between your PCW and other machines using 
 Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM.
 The saved settings can be reset to default through the modem command `AT&F`, but if the saved settings are preventing you from communicating with the modem then you may need to clear the NVRAM/EEPROM (re-flashing the firmware does not necessarily do this).  One way to clear the EEPROM is to compile and run this on the D1 mini ...
 
-`#include <EEPROM.h>`
+```
+#include <EEPROM.h>
 
-`void setup() {`
+void setup() {
 
     EEPROM.begin(512);
 
@@ -96,7 +97,8 @@ The saved settings can be reset to default through the modem command `AT&F`, but
     }
 
     EEPROM.end();
-`}`
+}
+```
 
 ***
 
