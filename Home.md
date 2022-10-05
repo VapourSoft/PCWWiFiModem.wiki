@@ -8,10 +8,11 @@
 </tr>
 </table>
 
-* Now you can transfer files to and from your PCW over WiFi using software like Kermit etc
+* Transfer files to and from your PCW over WiFi
 * Explore over 1,000 BBS : https://www.telnetbbsguide.com/bbs/connection/telnet/
-* Maybe even try out some MUDs: https://www.topmudsites.com/lastmonth.html
-* You can even redirect the PCW printer output over serial, and with a little ingenuity print wirelessly see the <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes">Usage Notes</a>
+* Immerse yourself in the world of MUD: https://www.topmudsites.com/lastmonth.html
+* Even wireless printing is a possibility
+see <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes">Usage Notes</a>
 
 
 # The hardware
