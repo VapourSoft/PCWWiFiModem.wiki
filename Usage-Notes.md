@@ -66,7 +66,7 @@ To redirect control back to the PCW hardware you would need to type from the **r
 
 
 ## Redirecting the printer
-It is possible to redirect the printer to the serial port. So provided you can establish a prior connection with appropriate software on the remote machine, you may be able to print remotely.  
+It is possible to redirect the printer to the serial port. So provided you can establish a prior connection with appropriate software on the remote machine, you may be able to print wirelessly.  
 
 **CP/M**
 `DEVICE LST:=SIO` Redirects the printer to the serial port.
