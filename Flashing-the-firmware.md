@@ -35,9 +35,9 @@ e.g.
 ## Updating the firmware "OTA"
 Once flashed and the connection to WiFi is established, firmware can also be updated through WiFi using the default OTA upload capability in Arduino IDE, PlatformIO (see platformio.ini), or the ESP8266 framework's espota.py
 
-## Testing
+## (Optional) Isolated Testing
 You can test the D1 mini's modem firmware through the USB cable without installing it on the PCB.  You will need terminal software on your computer that can connect to the com port.  You can even configure the <a href="https://www.seasip.info/Unix/Joyce/index.html">Joyce Emulator</a> to use it via it's 
  emulated CPS8256!
 
-## Alternate firmware
+## (Optional) Alternate firmware
 The hardware should be compatible with other ESP8266 platform firmware which uses a serial interface providing it uses (or can be configured to use) the D1 mini's TX/RX (and CTS/RTS if needed) pins.
