@@ -40,4 +40,4 @@ You can test the D1 mini's modem firmware through the USB cable without installi
  emulated CPS8256!
 
 ## (Optional) Alternate firmware
-The hardware should be compatible with other ESP8266 platform firmware which uses a serial interface providing it uses (or can be configured to use) the D1 mini's TX/RX (and CTS/RTS if needed) pins.
+The hardware should be compatible with other ESP8266 platform firmware which uses a serial interface providing it can use the D1 mini's TX/RX (and CTS/RTS if needed) pins.
