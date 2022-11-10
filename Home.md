@@ -16,7 +16,7 @@ see <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes">Usage 
 
 
 # The hardware
-
+You can find the PCB schematic and the parts needed to build this <a href="https://github.com/VapourSoft/PCWWiFiModem/tree/master/schematic">here</a> ready-made PCBs and kits may be available on <a href="https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2487249.m570.l1313&_nkw=amstrad+pcw+wifi+modem&_sacat=0">eBay</a> if you don't want to source these yourself
 <table>
 <tr>
 <td>
@@ -38,4 +38,9 @@ see <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes">Usage 
 </td>
 </tr>
 </table>
+
+# The firmware
+There are pre-built firmware <a href="https://github.com/VapourSoft/PCWWiFiModem/releases">releases</a> ready to upload to a WeMos D1 Mini, however, you can also build the firmware from the <a href=" https://github.com/VapourSoft/PCWWiFiModem">code</a>
+
+
 
