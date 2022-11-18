@@ -66,7 +66,7 @@ To redirect control back to the PCW hardware you would need to type from the **r
 
 
 ## Redirecting the printer
-It is possible to redirect the printer to the serial port. So provided you can establish a prior connection with appropriate software on the remote machine, you may be able to print wirelessly.  
+It is possible to redirect the printer to the serial port. So provided you can establish a prior connection with the appropriate software on the remote machine, you may be able to print wirelessly.  
 
 **CP/M**
 `DEVICE LST:=SIO` Redirects the printer to the serial port.
@@ -77,9 +77,21 @@ You will need LocoScript 2 or later and will need to install an appropriate prin
 ## File transfers
 There are many ways to transfer files between your PCW and other machines using the modem.  If you have a linux based machine, one easy way is to enable telnet connections and install kermit on it.  You can then use PCW comms software (which supports kermit) to dial your linux machine's IP address and login.  Through your new remote linux terminal, you can issue 'kermit send' and 'kermit receive' commands.  Please note there are security implications of enabling and using a telnet server!
 
-## Resetting
+# Software
+Some links to software that may come in useful.  These links are not checked or maintained:
+
+<a href="https://www.habisoft.com/pcwwiki/lib/exe/fetch.php?media=hardware:mskermit.zip">MSKERMIT</a> (v3.0 of 1990) For PC<br>
+<a href="https://www.habisoft.com/pcwwiki/lib/exe/fetch.php?media=hardware:kermpcw.zip">KERMPCW</a> (Kermit-80 v4.08 patched version for use with PCW with SIO)<br>
+<a href="https://www.kermitproject.org/ck90.html">C-Kermit</a> Kermit for use with Linux and many other computers including 8-bit<br>
+<a href="https://1drv.ms/u/s!Ag_OGVG92dmohKslmovsSUYEmEXqow?e=BfjVBq">CPM 1.07</a> PCW boot disk image use for faster baud rates<br>
+<a href="https://1drv.ms/u/s!Ag_OGVG92dmohI1YUV5iZUg-BT3J9Q?e=9yXBiF">QTERM</a> for PCW disk image - Good comms software<br>
+
+
+
+
+# Clearing NVRAM/EEPROM
 Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM.
-The saved settings can be reset to default through the modem command `AT&F`, but if the saved settings are preventing you from communicating with the modem then you may need to clear the NVRAM/EEPROM (re-flashing the firmware does not necessarily do this).  One way to clear the EEPROM is to compile and run this on the D1 mini ...
+The saved settings can be reset to default through the modem command `AT&F`, but if the saved settings prevent you from communicating with the modem then you may need to clear the NVRAM/EEPROM (re-flashing the firmware does not necessarily do this).  One way to clear the EEPROM is to compile and run this on the D1 mini ...
 
 ```
 #include <EEPROM.h>
