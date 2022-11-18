@@ -20,13 +20,14 @@
 
 ## Suggested order of assembly
 
-1. Capacitors & Resistor
-2. IC Sockets
-3. Sparkfun Logic Converter
-4. WeMos D1 Mini Sockets
-5. Connector
-6. ICs
-7. WeMos D1 Mini 
+1. Solder Capacitors & Resistor
+2. Solder IC Sockets
+3. Solder Sparkfun Logic Converter
+4. Solder WeMos D1 Mini Sockets
+5. Solder Connector (Edge / CN50)
+6. Install ICs
+7. Flash WeMos D1 Mini with Firmware
+8. Install WeMos D1 Mini 
 
 
 ## Tips
