@@ -36,7 +36,7 @@ see <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes">Usage 
 <td>
 <img src="https://user-images.githubusercontent.com/7388351/185817392-3936ba5d-a68e-49f6-820f-8eb89d49b2c9.png" width="50%" height="50%" />
 
-**PCB (rear-view) with Edge expansion connector**
+*PCB (rear-view) with Edge expansion connector*
 </td>
 </tr>
 </table>
