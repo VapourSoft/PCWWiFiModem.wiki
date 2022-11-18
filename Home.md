@@ -42,7 +42,7 @@ see <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes">Usage 
 </table>
 
 # The firmware
-There are pre-built firmware <a href="https://github.com/VapourSoft/PCWWiFiModem/releases">releases</a> ready to upload to a WeMos D1 Mini, however, you can also build the firmware from the <a href=" https://github.com/VapourSoft/PCWWiFiModem">code</a>
+There are pre-built firmware <a href="https://github.com/VapourSoft/PCWWiFiModem/releases">releases</a> ready to <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Flashing-the-firmware">flash</a> to the WeMos D1 Mini, however, you can also build the firmware from the <a href=" https://github.com/VapourSoft/PCWWiFiModem">code</a>
 
 
 
