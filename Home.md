@@ -12,8 +12,8 @@ Build your own Amstrad PCW WiFi modem, without the need for a separate serial in
 * Transfer files to and from your PCW over WiFi
 * Explore over 1,000 BBS : https://www.telnetbbsguide.com/bbs/connection/telnet/
 * Immerse yourself in the world of MUD: https://www.topmudsites.com/lastmonth.html
-* Even wireless printing is a possibility
-see <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes">Usage Notes</a>
+* Even wireless printing is a possibility see <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Usage-Notes">Usage Notes</a>
+* A big helping of nostalgia ... <p> [![IMAGE ALT TEXT](http://img.youtube.com/vi/1DmQ-PYYZ9w/0.jpg)](http://www.youtube.com/watch?v=1DmQ-PYYZ9w "Wifi Modems")
 
 
 # The hardware
