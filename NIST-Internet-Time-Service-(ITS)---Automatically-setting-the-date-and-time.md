@@ -11,7 +11,7 @@ By adding the command to your CP/M boot disk, and commands to set the serial par
 
 e.g: PROFILE.SUB<br>
 `setsio 9600 hs=off` <-- ensure that baud is 9600 and handshaking is off<br>
-`st ` <-- run the command to retrieve the time and set the PCW clock
+`st ` <-- run the command to retrieve the date and time from the internet and set the PCW clock
 
 You will of course need to use the setsio parameters that match your modem's current/saved configuration.
 
