@@ -21,6 +21,8 @@ e.g.<br>
 `st 8` <-- set time to UTC+08:00<br>
 `st -8` <-- set time to UTC-08:00<br>
 
+## Download st command
+You can download the st command from here: https://1drv.ms/u/s!Ag_OGVG92dmohMMlexac5OaM_pFMjA?e=w0GGXe
 
 
 
