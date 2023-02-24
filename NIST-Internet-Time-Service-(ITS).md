@@ -1,13 +1,14 @@
 # NIST Internet Time Service (ITS)
+## Setting the computer's date and time from the internet
 
 The modem supports the `ATRD` command which retrieves the current date and time from an atomic clock at NIST see: https://www.nist.gov/pml/time-and-frequency-division/time-distribution/internet-time-service-its
 
-With the `st` command you can leverage this to automatically set the PCW's system clock on boot, or on demand.
+With the `st` command you can leverage this to set the PCW's system clock on boot, or on demand.
 
 Before running the `st` command, the correct serial communication parameters need to be set using SETSIO so that it can communicate with the modem.  It will not work if the modem is not in command mode, i.e. already connected to a remote computer.
 
-## Setting the time automatically
-By adding the command to your CP/M boot disk, and commands to set the serial parameters and execute it in the PROFILE.SUB, the PCWs clock can be correctly set on every boot.
+## Setting the date and time automatically
+By copying the `st` command to your CP/M boot disk, and adding commands to a PROFILE.SUB file, the PCWs clock can be set correctly on every boot.
 
 e.g: PROFILE.SUB<br>
 `setsio 9600 hs=off` <-- ensure that baud is 9600 and handshaking is off<br>
