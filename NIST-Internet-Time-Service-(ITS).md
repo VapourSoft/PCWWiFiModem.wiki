@@ -1,20 +1,20 @@
 # NIST Internet Time Service (ITS)
 ## Setting the computer's date and time from the internet
 
-The modem supports the `ATRD` command which retrieves the current date and time from an atomic clock at NIST see: https://www.nist.gov/pml/time-and-frequency-division/time-distribution/internet-time-service-its
+The modem supports the `ATRD` at command which retrieves the current date and time from an atomic clock at NIST see: https://www.nist.gov/pml/time-and-frequency-division/time-distribution/internet-time-service-its
 
-With the `st` command you can leverage this to set the PCW's system clock on boot, or on demand.
+With the `st` program (see link to download below) you can leverage this to set the PCW's system clock on boot, or on demand.
 
-Before running the `st` command, the correct serial communication parameters need to be set using SETSIO so that it can communicate with the modem.  It will not work if the modem is not in command mode, i.e. already connected to a remote computer.
+Before running the `st` program, the correct serial communication parameters need to be set using SETSIO so that it can communicate with the modem.  It will not work if the modem is not in command mode, i.e. already connected to a remote computer.
 
 ## Setting the date and time automatically
-By copying the `st` command to your CP/M boot disk, and adding commands to a PROFILE.SUB file, the PCWs clock can be set correctly on every boot.
+By copying the `st` program to your CP/M boot disk, and adding commands to a PROFILE.SUB file, the PCWs clock can be set correctly on every boot.
 
 e.g: PROFILE.SUB<br>
 `setsio 9600 hs=off` <-- ensure that baud is 9600 and handshaking is off<br>
 `st ` <-- run the command to retrieve the date and time from the internet and set the PCW clock
 
-You will of course need to use the setsio parameters that match your modem's current/saved configuration.
+You will of course need to use the SETSIO parameters that match your modem's current/saved configuration.
 
 ## Timezones
 By default, the time is set to UTC.  You can add a positive or negative timezone offset in hours on the st command line:
@@ -22,8 +22,8 @@ e.g.<br>
 `st 8` <-- set time to UTC+08:00<br>
 `st -8` <-- set time to UTC-08:00<br>
 
-## Download st command
-You can download the st command from here: https://1drv.ms/u/s!Ag_OGVG92dmohMMlexac5OaM_pFMjA?e=w0GGXe
+## Download st program
+You can download the st program from here: https://1drv.ms/u/s!Ag_OGVG92dmohMMlexac5OaM_pFMjA?e=w0GGXe
 
 
 
