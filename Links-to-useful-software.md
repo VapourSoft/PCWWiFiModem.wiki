@@ -8,7 +8,9 @@ Some links to software that may come in useful.  These links are not checked or 
 <a href="https://1drv.ms/u/s!Ag_OGVG92dmohI1YUV5iZUg-BT3J9Q?e=9yXBiF">QTERM</a> for PCW disk image - Good comms software<br>
 <a href="https://1drv.ms/u/s!Ag_OGVG92dmohMMlexac5OaM_pFMjA?e=w0GGXe">ST</a> set PCW time from the internet see: <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/NIST-Internet-Time-Service-(ITS)">NIST Internet Time Service</a>
 
-Links to the ViewData VDU terminal software:
+Links to more comms software <a href="http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/">here</a><br> 
+
+including the ViewData VDU terminal software:
 
 <a href="http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.com">VDU.COM</a><br>
 <a href="http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.ovl">VDU.OVL</a><br>
