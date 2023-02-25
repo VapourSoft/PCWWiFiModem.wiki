@@ -13,4 +13,26 @@ The SETSIO command can be used to change the serial communication settings on th
 It could be due to the previous issue, but a mismatch between the PCW and the modem's handshaking settings specifically may cause no data to flow at all. For example, if you set the modem to expect hardware handshaking, then the modem will not send any data to the PCW unless it sees that it's CTS is active (clear to send the data).  So in this particular case, you should make sure the PCW also has handshaking enabled e.g. `SETSIO hs=on` or through an equivalent setting in your comms software.
 
 
+# Clearing NVRAM/EEPROM
+Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM.
+Although the saved settings can be reset to default through the modem command `AT&F`, if the current saved settings prevent you from communicating with the modem then you may need to clear the NVRAM/EEPROM (re-flashing the firmware does not necessarily do this).  One way to clear the EEPROM is to compile, upload and run this program on the D1 mini ...
 
+```
+#include <EEPROM.h>
+
+void setup() {
+
+    EEPROM.begin(512);
+
+    // write a 0 to all 512 bytes of the EEPROM
+
+    for (int i = 0; i < 512; i++) {
+
+        EEPROM.write(i, 0);
+
+    }
+
+    EEPROM.end();
+}
+```
+In a future version of the firmware, this will be made easier.
