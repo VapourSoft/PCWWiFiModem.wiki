@@ -12,7 +12,7 @@ Links to more comms software <a href="http://gaby.de/ftp/pub/cpm/znode51/pcwworl
 
 including the ViewData VDU terminal software:
 
-<a href="http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.com">VDU.COM</a><br>
+<a href="ftp://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.com">VDU.COM</a><br>
 <a href="http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.ovl">VDU.OVL</a><br>
 <a href="http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.doc">VDU.DOC</a><br>
 
