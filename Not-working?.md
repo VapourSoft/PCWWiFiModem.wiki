@@ -12,6 +12,16 @@ The SETSIO command can be used to change the serial communication settings on th
 ## Modem will not respond at all
 It could be due to the previous issue, but a mismatch between the PCW and the modem's handshaking settings specifically may cause no data to flow at all. For example, if you set the modem to expect hardware handshaking, then the modem will not send any data to the PCW unless it sees that it's CTS is active (clear to send the data).  So in this particular case, you should make sure the PCW also has handshaking enabled e.g. `SETSIO hs=on` or through an equivalent setting in your comms software.
 
+## High Baud rates
+
+Higher baud rates can result in lost characters on the screen in CP/M Plus 1.4 and earlier.  Please ensure you boot CP/M Plus 1.7 or later if you are using 9,600 / 19,200 baud. 
+
+Enabling Hardware Flow Control on the PCW side (in SETSIO, MAIL232 etc) and on the modem using the command AT&K1 is recommended for higher baud rates to protect against the PCW's receive buffer overflowing and resulting data loss.
+
+Note:
+As mentioned above - if you enable hardware flow control on the modem, then you must also enable it on the PCW otherwise you won't be able to communicate with the modem at all.
+
+
 
 # Clearing NVRAM/EEPROM
 Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM.
