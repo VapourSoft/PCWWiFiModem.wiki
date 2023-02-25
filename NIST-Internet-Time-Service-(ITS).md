@@ -5,7 +5,7 @@ The modem supports the `ATRD` at command which retrieves the current date and ti
 
 With ST.COM (see link to download below) you can retrieve the current time via the modem and set the PCW's system clock on boot, or on demand.
 
-Before running ST.COM, the correct serial communication parameters need to be set using SETSIO.COM so that it can communicate with the modem.  It will not work if the modem is not in command mode, e.g. it is already connected to a remote computer.
+Before running ST.COM, the correct serial communication parameters need to be set using SETSIO.COM so that it can communicate with the modem.  ST.COM will not work if the modem is not connected to WiFi and in command mode, e.g. if it is already connected to a remote computer.
 
 ## Setting the date and time automatically
 By copying ST.COM to your CP/M boot disk, and adding the appropriate commands to a PROFILE.SUB file, the PCWs clock can be set automatically on every boot.
