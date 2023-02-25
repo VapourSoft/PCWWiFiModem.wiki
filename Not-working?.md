@@ -1,4 +1,6 @@
 ## You do not see the "SIO/Centronics" mentioned in the CP/M boot message
+![image](https://user-images.githubusercontent.com/7388351/221329160-e0c17268-0f40-4714-be47-2b3a346dbbe0.png)
+
 This is possibly a soldering problem or chip seating issue. 
 1. Check for dry solder joints, and bridging.
 1. Check all ICs are oriented and seated in their sockets correctly.
