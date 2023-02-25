@@ -1,0 +1,9 @@
+# Software
+Some links to software that may come in useful.  These links are not checked or maintained:
+
+<a href="https://www.habisoft.com/pcwwiki/lib/exe/fetch.php?media=hardware:mskermit.zip">MSKERMIT</a> (v3.0 of 1990) For PC<br>
+<a href="https://www.habisoft.com/pcwwiki/lib/exe/fetch.php?media=hardware:kermpcw.zip">KERMPCW</a> (Kermit-80 v4.08 patched version for use with PCW with SIO)<br>
+<a href="https://www.kermitproject.org/ck90.html">C-Kermit</a> Kermit for use with Linux and many other computers including 8-bit<br>
+<a href="https://1drv.ms/u/s!Ag_OGVG92dmohKslmovsSUYEmEXqow?e=BfjVBq">CPM 1.07</a> PCW boot disk image use for faster baud rates<br>
+<a href="https://1drv.ms/u/s!Ag_OGVG92dmohI1YUV5iZUg-BT3J9Q?e=9yXBiF">QTERM</a> for PCW disk image - Good comms software<br>
+<a href="https://1drv.ms/u/s!Ag_OGVG92dmohMMlexac5OaM_pFMjA?e=w0GGXe">ST</a> set PCW time from the internet see: <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/NIST-Internet-Time-Service-(ITS)">NIST Internet Time Service</a>
