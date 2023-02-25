@@ -21,11 +21,10 @@ Enabling Hardware Flow Control on the PCW side (in SETSIO, MAIL232 etc) and on t
 Note:
 As mentioned above - if you enable hardware flow control on the modem, then you must also enable it on the PCW otherwise you won't be able to communicate with the modem at all.
 
+## Clearing NVRAM/EEPROM
+Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM, and these saved settings can be reset to default through the modem command `AT&F`, 
 
-
-# Clearing NVRAM/EEPROM
-Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM.
-Although the saved settings can be reset to default through the modem command `AT&F`, if the current saved settings prevent you from communicating with the modem then you may need to clear the NVRAM/EEPROM (re-flashing the firmware does not necessarily do this).  One way to clear the EEPROM is to compile, upload and run this program on the D1 mini ...
+However if you suspect the current saved settings are preventing the PCW from communicating with the modem, and all else fails, then it may be best to try clearing the D1 mini's NVRAM/EEPROM settings (re-flashing the firmware does not necessarily do this).  One way to clear the EEPROM is to compile, upload and run this little program on the D1 mini ...
 
 ```
 #include <EEPROM.h>
@@ -45,4 +44,6 @@ void setup() {
     EEPROM.end();
 }
 ```
-In a future version of the firmware, this will be made easier.
+
+You will then need to reflash the firmware.
+Luckily this is only needed in extreme cases, but in a future version of the firmware, this will be made easier.
