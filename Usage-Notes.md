@@ -26,13 +26,6 @@ You will need terminal software which supports ViewData and need to connect with
 
 ![image](https://user-images.githubusercontent.com/7388351/193589668-0133fcef-b15f-4c96-8b4a-fd9332d00823.png)
 
-
-
-Here are some links to the ViewData VDU terminal software:
-* http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.com
-* http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.ovl
-* http://gaby.de/ftp/pub/cpm/znode51/pcwworld/c101/user_0/vdu.doc
-
 _Tip: if a page requires you to press "ENTER" but nothing happens, try # instead._
 
 
