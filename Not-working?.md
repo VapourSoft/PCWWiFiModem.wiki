@@ -45,5 +45,6 @@ void setup() {
 }
 ```
 
-You will then need to reflash the firmware.
-Luckily this is only needed in extreme cases, but in a future version of the firmware, this will be made easier.
+You will then need to reflash the modem firmware.
+
+Luckily this procedure is only needed in rare circumstances, but a future version of the firmware will make clearing the NVRAM/EEPROM more straightforward.
