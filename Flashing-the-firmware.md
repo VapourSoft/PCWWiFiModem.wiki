@@ -26,7 +26,7 @@ All being well you should see:
 
 
 ## Using esptool
-Alternatively, pre-built <a href="https://github.com/VapourSoft/PCWWiFiModem/releases">Releases</a> can be uploaded using the *esptool.py* tool in the ESP8266 framework's tools directory. 
+Alternatively, pre-built <a href="https://github.com/VapourSoft/PCWWiFiModem/releases">Releases</a> can be flashed using the *esptool.py* tool in the ESP8266 framework's tools directory. 
 
 e.g.
  `python -m esptool --chip esp8266 --port COM7 write_flash --flash_mode dio --flash_size detect 0x0 "firmware.bin"`
