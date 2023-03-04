@@ -14,7 +14,7 @@ It is likely that the PCW's serial port settings are different from those of the
 
 The default modem setting is 9600 baud, 8 data bits, No Parity, and 1 stop bit with no flow control / handshaking - but if you alter the modem settings and use the command to save them into NVRAM then those settings will persist through resets and power offs.
 
-The SETSIO command can be used to change the serial communication settings on the PCW.
+Use the SETSIO command or your comms software to change the serial communication settings to match those of the modem.
 
 ## Modem will not respond at all
 
