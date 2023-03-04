@@ -18,7 +18,7 @@ Use the SETSIO command or your comms software to change the serial communication
 
 ## Modem will not respond at all
 
-If it has never worked then check the firmware was flashed correctly - you could remove the D1 mini from the PCB and connect it to another computer using a USB cable.  Then with a serial terminal program on the computer you can try typing AT commands to verify if the firmware is working.
+If it has never worked then check the firmware was flashed correctly - you could remove the D1 mini from the PCB and connect it to another computer using a USB cable.  Then with a serial terminal program on the computer change the com port settings ( to 9600 baud, 8 data bits, No Parity, and 1 stop bit with no flow control / handshaking) and you can try typing AT commands to verify if the firmware is working.
 
 If it previously worked then a mismatch between the PCW and the modem's handshaking settings can cause no data to flow at all. For example, if you set the modem to expect hardware handshaking, then the modem will not send any data to the PCW unless it sees that its CTS is active (clear to send data). So in this particular case, you should make sure the PCW also has handshaking enabled e.g. `SETSIO hs=on` or through an equivalent setting in your comms software.
 
