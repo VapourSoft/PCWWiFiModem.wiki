@@ -13,9 +13,11 @@
 
 If during a connection you see double echoing of your keystrokes or echoing when you don't expect it, it is likely that you are using Real or Fake telnet connection with a server that does not support the telnet protocol.  In this case, try connecting with "No telnet"
 
+***
+
 ## View Data / Prestel
 
-You will need terminal software which supports ViewData and need to connect with the No telnet ( ATNET0  / dial prefix: - ) for these sites.  Some examples ...
+You will need terminal software which supports ViewData ( <a href=" https://github.com/VapourSoft/PCWWiFiModem/wiki/Links-to-useful-software">see here</a> ) and must connect with the No telnet ( ATNET0  / dial prefix: - ) for these sites.  Some examples ...
 
 `ATDT-nx.nxtel.org:23280`
 
@@ -26,7 +28,9 @@ You will need terminal software which supports ViewData and need to connect with
 
 ![image](https://user-images.githubusercontent.com/7388351/193589668-0133fcef-b15f-4c96-8b4a-fd9332d00823.png)
 
-_Tip: if a page requires you to press "ENTER" but nothing happens, try # instead._
+**_Tip: if a page requires you to press "ENTER" but nothing happens, try # instead._**
+
+***
 
 
 ## Remote login to PCW 
@@ -48,6 +52,8 @@ You can find the PCW's IP Address using the `ATI` modem command
 To redirect control back to the PCW hardware you would need to type from the **remote** terminal `DEVICE CON:=CRT` 
 
 
+***
+
 ## Redirecting the printer
 It is possible to redirect the printer to the serial port. So provided you can establish a prior connection with the appropriate software on the remote machine, you may be able to print wirelessly.  
 
@@ -56,6 +62,8 @@ It is possible to redirect the printer to the serial port. So provided you can e
 
 **Locoscript**
 You will need LocoScript 2 or later and will need to install an appropriate printer driver which supports serial connections.
+
+***
 
 ## File transfers
 There are many ways to transfer files between your PCW and other machines using the modem.  If you have a linux based machine, one easy way is to enable telnet connections and install kermit on it.  You can then use PCW comms software (which supports kermit) to dial your linux machine's IP address and login.  Through your new remote linux terminal, you can issue 'kermit send' and 'kermit receive' commands.  Please note there are security implications of enabling and using a telnet server!
