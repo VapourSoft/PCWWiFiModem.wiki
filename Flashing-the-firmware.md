@@ -26,16 +26,19 @@ You should now have a directory looking similar to this:
 ***
 All being well you should see: 
 ![image](https://user-images.githubusercontent.com/7388351/186266860-d8af12cf-6556-4053-859b-3cf20f362a4c.png)
-***
 
 
 ***
 
-## Using esptool
+
+## (Alternate) Using esptool
 Alternatively, pre-built <a href="https://github.com/VapourSoft/PCWWiFiModem/releases">Releases</a> can be flashed using the *esptool.py* tool in the ESP8266 framework's tools directory. 
 
 e.g.
  `python -m esptool --chip esp8266 --port COM7 write_flash --flash_mode dio --flash_size detect 0x0 "firmware.bin"`
+
+
+***
 
 
 ## (Optional) Updating the firmware "OTA"
