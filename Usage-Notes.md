@@ -66,7 +66,7 @@ You will need LocoScript 2 or later and will need to install an appropriate prin
 ***
 
 ## File transfers
-There are many ways to transfer files between your PCW and other machines using the modem.  If you have a linux based machine, one easy way is to enable telnet connections and install kermit on it.  You can then use PCW comms software (which supports kermit) to dial your linux machine's IP address and login.  Through your new remote linux terminal, you can issue 'kermit send' and 'kermit receive' commands.  Please note there are security implications of enabling and using a telnet server!
+There are many ways to transfer files between your PCW and other machines using the modem.  If you have a linux based machine, you could install kermit software on it and enable telnet.  Using PCW comms software (which supports kermit), dial your linux machine's IP address (telnet default port is 23) and login.  Now you can issue 'kermit send' and 'kermit receive' commands in the terminal, and then select the appropriate action in your comms software to carry out the transfer.  Please note there are security implications of enabling and using a telnet server!
 
 
 ***
