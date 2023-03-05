@@ -1,6 +1,6 @@
 It is essential that the D1 mini is flashed sucessfully with the firmware in order for the modem to work.
 
-If you are not compiling the firmware yourself, then an easy way to flash the D1 mini is with the pre-built firmware and ESPEasyFlasher ... 
+An easy way to flash the D1 mini is with the pre-built firmware and ESPEasyFlasher ... 
 
 ![wemos-d1-mini](https://user-images.githubusercontent.com/7388351/222958514-588346d5-567a-4c9c-a25f-8575f7950b5a.jpg)
 
