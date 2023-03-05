@@ -19,7 +19,7 @@ Build your own Amstrad PCW WiFi modem, without the need for a separate serial in
 
 # The hardware
 * You can find the PCB schematic and the parts needed to build this <a href="https://github.com/VapourSoft/PCWWiFiModem/tree/master/schematic">here</a> 
-* PCBs / kits may be available on <a href="https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2487249.m570.l1313&_nkw=amstrad+pcw+wifi+modem&_sacat=0"><img src="https://user-images.githubusercontent.com/7388351/222985380-f1b3933b-af75-4097-8da3-d85a065e34b9.jpg" width="5%" height="5%" /></a>
+* PCBs and kits may be available on <a href="https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2487249.m570.l1313&_nkw=amstrad+pcw+wifi+modem&_sacat=0"><img src="https://user-images.githubusercontent.com/7388351/222985380-f1b3933b-af75-4097-8da3-d85a065e34b9.jpg" width="7%" height="7%" /></a>
 if you don't want to source these yourself
 
 <table>
