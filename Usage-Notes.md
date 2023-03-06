@@ -71,4 +71,9 @@ There are many ways to transfer files between your PCW and other machines using 
 
 ***
 
+## Internet time service
+It is possible to set the PCW's data and time from the internet <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/NIST-Internet-Time-Service-(ITS)">see here</a>
+
+***
+
 * _Viewdata screens above captured using VDU terminal and Joyce Emulator connected to D1 mini running the current PCWWiFiModem firmware_
