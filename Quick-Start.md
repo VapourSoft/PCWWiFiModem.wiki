@@ -15,7 +15,7 @@
 
 `ATC1` to connect to the network.
 
-`AT&W' will save your network settings
+`AT&W` will save your network settings
 
 Once you've done that, the modem will automatically connect to your WiFi network on power-up and will be ready to "dial up" a connection with ATDT. See: https://github.com/VapourSoft/PCWWiFiModem/wiki/Command-Reference
 
