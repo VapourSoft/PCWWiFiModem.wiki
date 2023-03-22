@@ -12,7 +12,7 @@ This is possibly a connection, soldering or IC (chip) seating issue.
 
 
 
-## Modem responds to commands with garbled characters
+## Modem responds with garbled characters
 
 It is likely that the PCW's serial port settings are different from those of the modem. For example, the baud rate settings may be different.
 
