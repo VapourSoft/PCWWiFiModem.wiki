@@ -24,13 +24,13 @@ Use the SETSIO command or your comms software to change the serial communication
 
 If it has never worked then check the firmware was flashed correctly - you could unplug the D1 mini from the PCB and connect it to another computer using a USB cable.  Then with a serial terminal program on the computer change the com port settings ( to 9600 baud, 8 data bits, No Parity, and 1 stop bit with no flow control / handshaking) and you can try typing AT commands to verify if the firmware is working.
 
-If it previously worked then in addition to a mismatch in baud rate settings, a mismatch between the PCW and the modem's hardware handshaking settings can prevent communication. For example, if you set the modem to use hardware handshaking, then the modem will not send any data to the PCW if it is not also in handshaking mode. If this is the case, you should enable handshaking on the PCW e.g. `SETSIO hs=on` or through an equivalent setting in your comms software.
+If it previously worked then in addition to a mismatch in baud rate settings, a mismatch between the PCW and the modem's hardware handshaking settings can prevent communication. For example, if you set the modem to use hardware handshaking (`AT&K1`), then the modem will not send any data to the PCW if it is not also in handshaking mode. If this is the case, you should enable handshaking on the PCW e.g. `SETSIO hs=on` or through an equivalent setting in your comms software.
 
 ## Lost characters/data
 
 Higher baud rates can result in lost characters on the screen in CP/M Plus 1.4 and earlier. Please ensure you boot CP/M Plus 1.7 or later if you are using 9,600 / 19,200 baud. 
 
-Enabling Hardware Flow Control on the PCW side (in SETSIO, MAIL232, etc) and on the modem using the command AT&K1 is recommended for higher baud rates to protect against the PCW's receive buffer overflowing and resulting data loss.
+Enabling Hardware Handshaking on the PCW side using `SETSIO hs=on`, or in your comms software, and on the modem using the command `AT&K1` is usually necessary for higher baud rates to protect against loss of data if the PCW cant keep up.
 
 Note:
 
