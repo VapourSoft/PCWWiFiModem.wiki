@@ -35,7 +35,7 @@
 * Check solder for bridging or dry joints before plugging in
 * After connecting the modem and booting into CP/M you should see SIO/Centronics add-on appear on the screen.
 ![image](https://user-images.githubusercontent.com/7388351/194954756-9340f0ca-5111-4852-921a-1c2a6123a2a1.png)
-  <br>(If this does not appear then something is wrong.  It's recommended to re-check all soldering and ensure all chips are seated correctly etc)
+  <br>(If this does not appear then something is wrong.  It's recommended to ensure the PCW's connector contacts are clean (they can pick up a lot of gunk over the years), re-check all soldering and ensure all chips are seated correctly etc)
 * Ensure you select 9600 baud on PCW to match the default modem baud
 * Assuming you are using the firmware in this project, using the <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Command-Reference">AT Commands</a>:
 
