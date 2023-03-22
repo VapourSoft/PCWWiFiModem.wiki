@@ -6,9 +6,11 @@ This is possibly a connection, soldering or IC (chip) seating issue.
 
 1. Ensure PCW's connector contacts are completely clean using an appropriate cleaner
 
+1. Check all ICs are oriented and correctly seated
+
 1. Check for dry solder joints, and bridging
 
-1. Check all ICs are oriented and correctly seated
+
 
 ## Modem responds to commands with rubbish/garbage/garbled characters
 
