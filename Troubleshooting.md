@@ -16,7 +16,7 @@ This is possibly a connection, soldering or IC (chip) seating issue.
 
 It is likely that the PCW's serial port settings are different from those of the modem. For example, the baud rate settings may be different.
 
-The default modem setting is 9600 baud, 8 data bits, No Parity, and 1 stop bit with no flow control / handshaking - but if you alter the modem settings and use the command to save them into NVRAM then those settings will persist through resets and power offs.
+The default modem setting is 9600 baud, 8 data bits, No Parity, and 1 stop bit with no flow control / handshaking - but if you alter the modem settings and use the `AT&W` command to save them into NVRAM then those settings will persist through resets and power offs.
 
 Use the SETSIO command or your comms software to change the serial communication settings to match those of the modem.
 
