@@ -30,7 +30,7 @@ If it previously worked then in addition to a mismatch in baud rate settings, a 
 
 Higher baud rates can result in lost characters on the screen in CP/M Plus 1.4 and earlier. Please ensure you boot CP/M Plus 1.7 or later if you are using 9,600 / 19,200 baud. 
 
-Enabling Hardware Handshaking on the PCW side using `SETSIO hs=on`, or in your comms software, and on the modem using the command `AT&K1` is usually necessary for higher baud rates to protect against loss of data if the PCW cant keep up.
+Enabling Hardware Handshaking on the PCW side (e.g. using `SETSIO hs=on` or your comms software) and on the modem using the command `AT&K1` is usually necessary for higher baud rates to protect against loss of data if the PCW cant keep up.
 
 Note:
 
