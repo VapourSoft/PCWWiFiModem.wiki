@@ -26,6 +26,12 @@ If it has never worked then check the firmware was flashed correctly - you could
 
 If it previously worked then in addition to a mismatch in baud rate settings, a mismatch between the PCW and the modem's hardware handshaking settings can prevent communication. For example, if you set the modem to use hardware handshaking (`AT&K1`), then the modem will not send any data to the PCW if it is not also in handshaking mode. If this is the case, you should enable handshaking on the PCW e.g. `SETSIO hs=on` or through an equivalent setting in your comms software.
 
+## Modem occasionally does not respond after power on
+
+Sometimes the modem may not respond after powering on the PCW. If this happens, press the reset button on the D1 mini. The issue is caused by the Z80 Dart occasionally leaving the CTS line floating high on power on, which prevents the D1 mini from booting. A permanently solution is to add a 10k resistor between HV1 and GND...
+
+<img src="https://user-images.githubusercontent.com/7388351/227794182-b36580ea-fed2-453c-8ecc-ad9fc32590b9.jpg" width="15%" height="15%" />
+
 ## Lost characters/data
 
 Higher baud rates can result in lost characters on the screen in CP/M Plus 1.4 and earlier. Please ensure you boot CP/M Plus 1.7 or later if you are using 9,600 / 19,200 baud. 
