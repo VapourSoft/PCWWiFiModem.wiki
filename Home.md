@@ -32,14 +32,15 @@ if you don't want to source these yourself
 </tr>
 <tr>
 <td>
-<img src="https://user-images.githubusercontent.com/7388351/174829456-bd872cc2-19c1-4896-a7af-a1f8bb2dee03.JPG" width="50%" height="50%" />
+<img src="https://user-images.githubusercontent.com/7388351/174829402-e5ef6559-9daf-4006-9145-2cd301b8c88e.jpg" width="50%" height="50%" />
 
-*PCB for CN-50 expansion connector*
+
+*CN-50 expansion connector version*
 </td>
 <td>
 <img src="https://user-images.githubusercontent.com/7388351/185817392-3936ba5d-a68e-49f6-820f-8eb89d49b2c9.png" width="50%" height="50%" />
 
-*PCB (rear-view) with Edge expansion connector*
+*(rear-view) with edge expansion connector*
 </td>
 </tr>
 </table>
