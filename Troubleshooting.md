@@ -46,7 +46,7 @@ As mentioned above - if you enable hardware flow control on the modem, then you 
 
 Pressing the reset button on the D1 Mini will reboot the modem, loading the saved settings from EEPROM. These saved settings can be reset to default through the modem command `AT&F`, 
 
-However, if you suspect the current saved settings are preventing the PCW from communicating with the modem, and all else fails, then it may be advisable to try clearing the D1 mini's NVRAM/EEPROM settings (re-flashing the firmware does not necessarily do this). One way to clear the EEPROM is to compile, upload and run this small program on the D1 mini ...
+However, if you suspect the current saved settings are preventing the PCW from communicating with the modem, and all else fails, then you can clear the the D1 mini's NVRAM settings (re-flashing the firmware does not necessarily do this). At present this needs to be done by compiling and flashing this small program on the D1 mini ...
 
 ```
 
@@ -70,7 +70,7 @@ void setup() {
 
 ```
 
-You will then need to reflash the modem firmware.
+You will then of course need to reflash the modem firmware.
 
 Luckily this procedure is only needed in rare circumstances, but a future version of the firmware will make clearing the NVRAM/EEPROM more straightforward.
 
