@@ -4,6 +4,15 @@
 
 <img src="https://user-images.githubusercontent.com/7388351/174829402-e5ef6559-9daf-4006-9145-2cd301b8c88e.jpg" width="50%" height="50%" />
 
+# Getting ready
+
+You will need to: 
+
+* obtain a ready made PCB, or make one using the schematic: https://github.com/VapourSoft/PCWWiFiModem/blob/master/schematic/PCWWiFiModem.svg
+* source the parts from the BOM https://github.com/VapourSoft/PCWWiFiModem/blob/master/schematic/PCWWiFiModem_BOM_1_1.csv
+
+# Assembly
+
 ## Essential
 
 **Ensure correct orientation of the PCW expansion connector to avoid damage to PCW or WiFi Modem:**
@@ -35,11 +44,5 @@
 * Check solder for bridging or dry joints before plugging in
 * After connecting the modem and booting into CP/M you should see SIO/Centronics add-on appear on the screen.
 ![image](https://user-images.githubusercontent.com/7388351/194954756-9340f0ca-5111-4852-921a-1c2a6123a2a1.png)
-  <br>(If this does not appear then something is wrong.  It's recommended to ensure the PCW's connector contacts are clean (they can pick up a lot of gunk over the years), re-check all soldering and ensure all chips are seated correctly etc)
-* Ensure you select 9600 baud on PCW to match the default modem baud
-* Assuming you are using the firmware in this project, using the <a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Command-Reference">AT Commands</a>:
-
-   * If using baud rates 9,600 or 19,200 then you should enable hardware flow control on the PCW and Modem and boot with CP/M version 1.7 or above to avoid possible character loss at these speeds.
-   * After the initial setup (Wifi details etc), remember to save your modem settings with _AT&W_ (<a href="https://github.com/VapourSoft/PCWWiFiModem/wiki/Command-Reference">AT Commands</a>) if you want them to be restored after a reset or power off.
-
+  <br>(If this does not appear then something isnt quite right, please see: https://github.com/VapourSoft/PCWWiFiModem/wiki/Troubleshooting )
 
