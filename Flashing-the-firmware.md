@@ -1,4 +1,4 @@
-It is essential that the D1 mini is flashed sucessfully with the firmware in order for the modem to work.
+It is essential that the D1 mini is flashed successfully with the firmware in order for the modem to work.
 
 You can flash the D1 mini with the pre-built firmware using ESPEasyFlasher ... 
 
