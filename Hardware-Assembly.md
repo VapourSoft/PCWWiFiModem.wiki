@@ -15,11 +15,13 @@ You will need to:
 
 ## Essential
 
-**Ensure correct orientation of the PCW expansion connector to avoid damage to PCW or WiFi Modem:**
+**Correctly position and orient the PCW expansion connector**
 
-**Centronics connector PCB version**: the connector should be orientated and mounted on the back of the PCB (opposite side to the ICs) so that when the WiFi Modem is plugged in the text on the PCB is the right way up (see photo)
+the connector must be mounted on the back of the PCB (opposite side to the rest of of the components)
 
-**Edge connector PCB version**: the connector should be mounted on the back of the PCB (opposite side to the ICs).  You must always plug the WiFi Modem in so that the text on the PCB is the right way up - you should add an "Intercontact Key Plug" to the edge socket connector in line with the PCW's edge connector gap to ensure it can only be plugged in this way.
+**Centronics connector PCB version**: The connector is not symmetrical so you must orient and solder it so that when the WiFi Modem is plugged into the computer the PCB is the right way up as shown in the photo above.
+
+**Edge connector PCB version**: There is no specific orientation for the edge connector.  But without a "Intercontact Key Plug" there is nothing to prevent you plugging the board in upside down (which will likely damage both it and the computer).  You must be careful to always plug the WiFi Modem in so that the PCB is the right way up (see image above), but it is recommended to obtain and fit a "Intercontact Key Plug" to the edge socket in line with the gap in the PCW's edge connector to ensure it can only be plugged in the correct way.
 
 **Ensure that Components are oriented correctly**:  
 * For the ICs - pay attention to the circular notch on the PCB IC outlines which you should align with your sockets, but most importantly with the ICs themselves.  Note that the **Z80 Dart/SIO is mounted inverted** in relation to the other ICs.
