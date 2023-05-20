@@ -28,7 +28,7 @@ If it previously worked then in addition to a mismatch in baud rate settings, a 
 
 ## Modem occasionally does not respond after power on
 
-Sometimes the modem may not respond after powering on the PCW. If this happens, press the reset button on the D1 mini. The issue is caused by the Z80 Dart occasionally leaving the CTS line floating high on power on, which prevents the D1 mini from booting. A permanently solution is to add a 10k resistor between HV1 and GND...
+Sometimes the modem may not respond after powering on the PCW. If this happens, press the reset button on the D1 mini. The issue is caused by the Z80 Dart/SIO occasionally leaving the CTS line floating high on power on, which prevents the D1 mini from booting. A permanently solution is to add a 10k resistor between HV1 and GND...
 
 <img src="https://user-images.githubusercontent.com/7388351/227794182-b36580ea-fed2-453c-8ecc-ad9fc32590b9.jpg" width="15%" height="15%" />
 
