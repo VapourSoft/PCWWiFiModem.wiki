@@ -14,6 +14,8 @@ This is possibly a connection, soldering or IC (chip) seating issue.
 
 ## Modem responds with garbled characters
 
+**If this is sporadic see _Lost characters/data_ instead**
+
 It is likely that the PCW's serial port settings are different from those of the modem. For example, the baud rate settings may be different.
 
 The default modem setting is 9600 baud, 8 data bits, No Parity, and 1 stop bit with no flow control / handshaking - but if you alter the modem settings and use the `AT&W` command to save them into NVRAM then those settings will persist through resets and power offs.
@@ -22,7 +24,7 @@ Use the SETSIO command or your comms software to change the serial communication
 
 ## Modem will not respond at all
 
-If it has never worked then check the firmware was flashed correctly - you could unplug the D1 mini from the PCB and connect it to another computer using a USB cable.  Then with a serial terminal program on the computer change the com port settings ( to 9600 baud, 8 data bits, No Parity, and 1 stop bit with no flow control / handshaking) and you can try typing AT commands to verify if the firmware is working.
+If you have not been able to get anything back from the modem at all then check the firmware was flashed correctly - you could unplug the D1 mini from the PCB and connect it to another computer using a USB cable.  Then with a serial terminal program on the computer change the com port settings ( to 9600 baud, 8 data bits, No Parity, and 1 stop bit with no flow control / handshaking) and you can try typing AT commands to verify if the firmware is working.
 
 If it previously worked then in addition to a mismatch in baud rate settings, a mismatch between the PCW and the modem's hardware handshaking settings can prevent communication. For example, if you set the modem to use hardware handshaking (`AT&K1`), then the modem will not send any data to the PCW if it is not also in handshaking mode. If this is the case, you should enable handshaking on the PCW e.g. `SETSIO hs=on` or through an equivalent setting in your comms software.
 
