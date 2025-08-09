@@ -6,6 +6,8 @@ You can flash the D1 mini with the pre-built firmware using ESPEasyFlasher ...
 
 _**Do not flash the firmware via USB while the device is attached to the PCW**.  The D1 Mini should be removed from the board before flashing_
 
+If your D1 Mini uses the CH340 UART and you are connecting from Windows you might need to install a driver so that Windows can see it's com port: https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/windows-710 **NOTE **the later 3.8 version of this driver is known not to be compatible with the D1 MINI.
+
 ## Using ESPEasyFlasher (Windows only)
 
 1) Download ESPEasyFlasher (e.g. FlashESP-1.2.zip) from here: https://github.com/raomin/ESPEasyFlasher/releases 
@@ -16,7 +18,7 @@ _**Do not flash the firmware via USB while the device is attached to the PCW**. 
 You should now have a directory looking similar to this: 
 ![image](https://user-images.githubusercontent.com/7388351/186262859-4f96b099-6c44-4272-8e32-7f2138682bca.png)
 ***
-5) Ensure the WeMos D1 Mini is connected correctly to the PC using a USB data cable (some USB cables exist which only provide power and wont work).  If your D1 Mini uses the CH340 UART you might need to install this driver so that Windows can see it's com port: https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/windows-710 
+5) Ensure the WeMos D1 Mini is connected correctly to the PC using a USB data cable (some USB cables exist which only provide power and wont work).   
 6) Run FlashESP8266.exe
 7) Select the COM-Port that the D1 Mini is using, and the firmware.bin file
 ***
