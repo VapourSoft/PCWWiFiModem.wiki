@@ -14,9 +14,7 @@ This is possibly a connection, soldering or IC (chip) seating issue.
 `serial.serialutil.SerialException: Cannot configure port, something went wrong. Original message: PermissionError(13, 'A device attached to the system is not functioning.', None, 31)`
 `*** [upload] Error 1`
 
-Please check your CH340 has not been upgraded.  Its been reported that the Windows CH340 driver version 3.8 at least breaks the communication with D1 Mini. Version 3.5 is known to work as does the one here: https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/windows-710
-
-see here for more info: https://forum.arduino.cc/t/serial-serialutil-serialexception-cannot-configure-port-something-went-wrong-original-message-permissionerror-13-a-device-attached-to-the-system/1123035/8
+Please check your Windows CH340 has not been automatically 'upgraded'.  It's been reported that the Windows CH340 driver version 3.8 breaks the communication with D1 Mini. The Version here works: https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/windows-710 as does Version 3.5 linked to here: https://forum.arduino.cc/t/serial-serialutil-serialexception-cannot-configure-port-something-went-wrong-original-message-permissionerror-13-a-device-attached-to-the-system/1123035/8
 
 
 ## Modem responds with garbled characters
