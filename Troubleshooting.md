@@ -2,13 +2,16 @@
 
 ![image](https://user-images.githubusercontent.com/7388351/221329160-e0c17268-0f40-4714-be47-2b3a346dbbe0.png)
 
-This is possibly a connection, soldering or IC (chip) seating issue. 
+This will be caused by a physical connection or IC issue (the D1 Mini / Logic converter can be discounted for this issue)
 
-1. Ensure PCW's connector contacts are completely clean using an appropriate cleaner
+1. Ensure the PCW's motherboard connector contacts are completely clean using an appropriate contact cleaner
 
-1. Check all ICs are oriented and correctly seated
+1. Double check all solder joints - look for dry solder joints / bridging etc
 
-1. Check for dry solder joints, and bridging
+1. Ensure all of the ICs are oriented and correctly seated in their sockets
+
+1. Try alternate ICs in case you any are defective
+
 
 ## Port Error uploading firmware to D1 Mini with CH340 Serial port on Windows
 `serial.serialutil.SerialException: Cannot configure port, something went wrong. Original message: PermissionError(13, 'A device attached to the system is not functioning.', None, 31)`
