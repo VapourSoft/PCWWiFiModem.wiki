@@ -6,9 +6,9 @@ This will be caused by a physical connection or IC issue (the D1 Mini / Logic co
 
 1. Ensure the PCW's motherboard connector contacts are completely clean using an appropriate contact cleaner
 
-1. Double check all solder joints - look for dry solder joints / bridging etc
-
 1. Ensure all of the ICs are oriented and correctly seated in their sockets
+
+1. Double check all solder joints - look for dry solder joints / bridging etc
 
 1. Try alternate ICs in case you any are defective
 
